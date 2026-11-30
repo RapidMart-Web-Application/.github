@@ -1,4 +1,4 @@
-# 🛒 RapidMart – Multi-Store Quick Commerce Platform
+# RapidMart – Multi-Store Quick Commerce Platform
 
 **RapidMart** is a full-stack, location-aware multi-store quick-commerce platform designed to deliver a seamless online shopping experience. It connects customers with nearby operational stores, provides real-time product availability, and supports distributed order fulfillment across multiple stores.
 
@@ -6,9 +6,9 @@ Built using **Angular, ASP.NET Core Web API, SQL Server, and Redis**, RapidMart 
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
-### 🛍️ Customer Experience
+### Customer Experience
 - User registration and JWT-based authentication.
 - Browse products, categories, and subcategories.
 - Product search, filtering, and sorting.
@@ -21,7 +21,7 @@ Built using **Angular, ASP.NET Core Web API, SQL Server, and Redis**, RapidMart 
 - Refund status tracking.
 - Real-time notifications.
 
-### 🏬 Multi-Store Management
+### Multi-Store Management
 - Multiple operational stores within one platform.
 - Location-based store discovery using Uber H3.
 - Individual inventory management for each store.
@@ -31,7 +31,7 @@ Built using **Angular, ASP.NET Core Web API, SQL Server, and Redis**, RapidMart 
 - SalesStaff assignment to store fulfillments.
 - Store-level operational dashboards.
 
-### 👑 SuperAdmin Management
+### SuperAdmin Management
 - Centralized platform management.
 - Create and manage stores.
 - View individual store details.
@@ -40,7 +40,7 @@ Built using **Angular, ASP.NET Core Web API, SQL Server, and Redis**, RapidMart 
 - Platform-level business overview.
 - Store performance and reporting interfaces.
 
-### 👨‍💼 Employee Management
+### Employee Management
 - Role-based access control.
 - Admin and Manager store-level operations.
 - SalesStaff order fulfillment.
@@ -50,7 +50,7 @@ Built using **Angular, ASP.NET Core Web API, SQL Server, and Redis**, RapidMart 
 - Return and refund workflows.
 - Inventory monitoring and stock alerts.
 
-### 🔔 Real-Time Notifications
+### Real-Time Notifications
 - SignalR-based real-time communication.
 - New order notifications.
 - Order status updates.
@@ -60,7 +60,7 @@ Built using **Angular, ASP.NET Core Web API, SQL Server, and Redis**, RapidMart 
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 RapidMart follows a layered backend architecture with a separate Angular frontend.
 
@@ -113,7 +113,7 @@ The backend uses Repository Pattern, Unit of Work, Dependency Injection, and Ent
 
 ---
 
-## 🏬 Multi-Store Architecture
+## Multi-Store Architecture
 
 A key feature of RapidMart is its location-aware multi-store architecture.
 
@@ -190,7 +190,7 @@ This architecture separates the overall customer order from individual store ful
 
 ---
 
-## 💳 Payment Integration – Razorpay
+## Payment Integration – Razorpay
 
 RapidMart integrates Razorpay for online payments.
 
@@ -210,7 +210,7 @@ Refund processing is also supported through the payment integration.
 
 ---
 
-## 🗺️ Geospatial & Delivery Integration
+## Geospatial & Delivery Integration
 
 ### Uber H3
 
@@ -230,7 +230,7 @@ These integrations support delivery-related distance and routing operations with
 
 ---
 
-## ⚡ Redis Caching
+## Redis Caching
 
 Redis is integrated to support caching and improve application performance.
 
@@ -238,7 +238,7 @@ It helps reduce repeated database operations for suitable frequently accessed da
 
 ---
 
-## 🔐 Authentication & Security
+## Authentication & Security
 
 RapidMart implements authentication and authorization using ASP.NET Core Identity and JWT.
 
@@ -267,7 +267,7 @@ Authorization is enforced by the backend, ensuring users can access only the ope
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Frontend
 
@@ -315,7 +315,7 @@ Authorization is enforced by the backend, ensuring users can access only the ope
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 RapidMart is maintained as separate frontend and backend repositories.
 
@@ -354,7 +354,7 @@ RapidMart-Frontend/
 
 ---
 
-## ⚙️ Running the Project Locally
+## Running the Project Locally
 
 ### Prerequisites
 
@@ -440,7 +440,7 @@ Ensure the frontend environment configuration points to the running backend API.
 
 ---
 
-## 📈 Engineering Highlights
+## Engineering Highlights
 
 RapidMart demonstrates practical implementation of several full-stack engineering concepts:
 
@@ -464,7 +464,7 @@ RapidMart demonstrates practical implementation of several full-stack engineerin
 
 ---
 
-## 📌 Project Status
+## Project Status
 
 RapidMart's core full-stack multi-store functionality has been implemented.
 
@@ -474,7 +474,7 @@ Deployment and further infrastructure improvements can be carried out as the nex
 
 ---
 
-## 👨‍💻 About the Project
+## About the Project
 
 RapidMart is a full-stack portfolio project developed to explore and implement real-world e-commerce and quick-commerce architecture.
 
